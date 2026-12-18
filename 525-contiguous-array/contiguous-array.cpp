@@ -7,7 +7,7 @@ public:
                 nums[i]=-1;
           }
         }
-          map<int,int> mpp;
+          unordered_map<int,int> mpp;
           mpp[0]=-1;
           int sum=0;
           int maxlength=0;
